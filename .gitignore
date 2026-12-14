@@ -1,0 +1,14 @@
+# Screenshots (for local verification only)
+screenshots/
+
+# Node dependencies
+node_modules/
+package.json
+package-lock.json
+
+# Playwright script
+screenshot.js
+
+# OS files
+.DS_Store
+Thumbs.db

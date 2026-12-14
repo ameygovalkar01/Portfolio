@@ -1,0 +1,5 @@
+# Portfolio of Amey Govalkar — AI/ML Engineer
+User-agent: *
+Allow: /
+
+Sitemap: https://ameygovalkar01.github.io/sitemap.xml
